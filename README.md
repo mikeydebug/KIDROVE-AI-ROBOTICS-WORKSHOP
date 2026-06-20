@@ -1,43 +1,85 @@
-# 🤖 Kidrove — AI & Robotics Summer Workshop
+# 🚀 Kidrove AI & Robotics Workshop
 
-**Live Demo:** [Add Vercel link here]  
-**GitHub:** github.com/mikeydebug/kidrove-workshop
+<div align="center">
+  <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&q=80" alt="Kidrove AI Robotics Workshop" width="100%" style="border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.4);">
+</div>
 
-## Overview
-A production-quality workshop landing page for Kidrove's AI & Robotics Summer Workshop (8-14 years, 4 weeks, online, ₹2,999).
+<br />
 
-## Tech Stack
-| Layer    | Tech                                          |
-|----------|-----------------------------------------------|
-| Frontend | React 18, TypeScript, Vite, Tailwind CSS v4  |
-| UI       | shadcn/ui, Framer Motion, Lucide React        |
-| Custom   | cascade-text (stagger animation), ink-reveal  |
-| Backend  | Express.js, TypeScript, MongoDB, Mongoose     |
-| Deploy   | Vercel (frontend), Railway (backend)          |
+<div align="center">
+  <strong>A premium, fully-animated full-stack landing page built for the Kidrove AI & Robotics Summer Workshop.</strong>
+</div>
 
-## Setup
+<br />
+
+<div align="center">
+  <a href="#features">✨ Features</a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
+  <a href="#tech-stack">💻 Tech Stack</a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
+  <a href="#getting-started">🚀 Getting Started</a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
+  <a href="#animations">🎨 Animations</a>
+</div>
+
+---
+
+## ✨ Features
+
+- **Stunning UI/UX**: Dark mode aesthetic with beautiful glassmorphism, dynamic glowing gradients, and fluid micro-interactions.
+- **Framer Motion Mastery**: Complex entry staggers, scroll-triggered animations (`whileInView`), and interactive hover physics.
+- **Responsive Layouts**: Flawlessly adjusts from mobile devices to ultra-wide displays using Tailwind CSS grids and flexbox.
+- **Full-Stack Integration**: Connected to an Express.js & MongoDB backend to capture student enrollment leads securely.
+- **Interactive FAQ**: Custom-built, animated accordion to handle customer queries efficiently.
+
+## 💻 Tech Stack
 
 ### Frontend
+- **Framework**: React 18 + Vite (TypeScript)
+- **Styling**: Tailwind CSS v3 (Downgraded for stability), PostCSS
+- **Animations**: Framer Motion
+- **UI Components**: custom-built shadcn/ui inspired primitives
+- **Icons**: Lucide React
+
+### Backend
+- **Framework**: Express.js (TypeScript)
+- **Database**: MongoDB (via Mongoose)
+- **Middleware**: CORS, Body Parser
+- **Running**: Nodemon & ts-node
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/mikeydebug/KIDROVE-AI-ROBOTICS-WORKSHOP.git
+cd KIDROVE-AI-ROBOTICS-WORKSHOP
+```
+
+### 2. Setup the Backend
+```bash
+cd backend
+npm install
+# Create a .env file with your MONGO_URI and PORT=5000
+npm run dev
+```
+
+### 3. Setup the Frontend
 ```bash
 cd frontend
 npm install
-npm run dev     # http://localhost:5173
+npm run dev
 ```
+The application will launch on `http://localhost:5173` (or `5174`).
 
-### Backend
-```bash
-cd backend
-# Create .env with:
-# MONGODB_URI=mongodb://localhost:27017/kidrove-workshop
-# PORT=5000
-npm install
-npm run dev     # http://localhost:5000
-```
+## 🎨 Animations & Design Details
 
-## API
-`POST /api/enquiry` — Register for workshop  
-Body: `{ name, email, phone, age }`  
-Returns: `{ success, message, data }`
+This project heavily utilizes advanced CSS and Framer Motion techniques:
 
-## Author
-Mayank Soni | cs24b1031@iiitr.ac.in | IIIT Raichur | github.com/mikeydebug
+- **Animated Gradient Borders**: Cards dynamically shift colors across blue, purple, and orange continuously using keyframe rotations.
+- **InkReveal Canvas**: A custom HTML5 Canvas implementation that dynamically masks and reveals images based on programmatic brush strokes.
+- **Cascade Text Reveal**: A stagger-delayed text entry animation that uses `Intl.Segmenter` to split and float individual characters into view.
+- **Floating Badges**: Contextual "500+ Kids Enrolled" and "4.9/5 Rating" badges that continuously float using CSS `translateY` physics.
+
+<br />
+
+---
+<div align="center">
+  <p>Built with ❤️ for Kidrove to inspire the next generation of engineers.</p>
+</div>
