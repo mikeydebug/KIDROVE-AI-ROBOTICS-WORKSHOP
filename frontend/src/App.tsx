@@ -1,5 +1,3 @@
-import { useEffect } from 'react'
-import { motion } from 'framer-motion'
 import Navbar from './components/Navbar'
 import HeroSection from './components/sections/HeroSection'
 import WorkshopDetails from './components/sections/WorkshopDetails'
@@ -13,11 +11,37 @@ function App() {
     <div className="min-h-screen bg-[#0B0F1E]">
       <Navbar />
       <main>
-        <section id="hero"><HeroSection /></section>
-        <section id="details"><WorkshopDetails /></section>
-        <section id="outcomes"><LearningOutcomes /></section>
-        <section id="faq"><FAQSection /></section>
-        <section id="register"><RegistrationForm /></section>
+        <section id="hero" style={{ paddingTop: '72px' }}>
+          <HeroSection />
+        </section>
+        <section
+          id="details"
+          className="py-24"
+          style={{ background: '#0F1526' }}
+        >
+          <WorkshopDetails />
+        </section>
+        <section
+          id="outcomes"
+          className="py-24"
+          style={{ background: '#0D1229' }}
+        >
+          <LearningOutcomes />
+        </section>
+        <section
+          id="faq"
+          className="py-24"
+          style={{ background: '#0B0F1E' }}
+        >
+          <FAQSection />
+        </section>
+        <section
+          id="register"
+          className="py-24"
+          style={{ background: 'linear-gradient(135deg, #0B0F1E 0%, #120B2E 50%, #0B0F1E 100%)' }}
+        >
+          <RegistrationForm />
+        </section>
       </main>
       <Footer />
     </div>
