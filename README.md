@@ -13,6 +13,14 @@
 <br />
 
 <div align="center">
+  <a href="https://kidrove-ai-robotics-workshop-sepia.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🔴_Live_Demo-View_Website-FF6B35?style=for-the-badge" alt="Live Demo" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
   <a href="#features">✨ Features</a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
   <a href="#tech-stack">💻 Tech Stack</a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
   <a href="#getting-started">🚀 Getting Started</a> &nbsp;&nbsp;&bull;&nbsp;&nbsp;
